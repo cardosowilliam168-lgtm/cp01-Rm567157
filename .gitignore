@@ -1,0 +1,7 @@
+# Build do IntelliJ / javac
+out/
+*.class
+
+# Arquivos locais do IntelliJ
+.idea/workspace.xml
+.idea/shelf/
