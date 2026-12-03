@@ -44,12 +44,12 @@ classDiagram
 
 ## Como executar
 
-**IntelliJ IDEA:** abra a pasta do repositório e rode a classe `Main` (em `untitled/src`).
+**IntelliJ IDEA:** abra a pasta do repositório, marque `src` como *Sources Root* (se o IntelliJ não fizer isso sozinho) e rode a classe `Main`.
 
 **Terminal (Java 17 ou superior):**
 
 ```bash
-javac -d out untitled/src/*.java
+javac -d out src/*.java
 java -cp out Main
 ```
 
